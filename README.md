@@ -1,5 +1,9 @@
-## Hi there 👋
-
+## 👋 This is Yue Young
+## 🔭 Currently working on Java/Python projects
+## 🚗 Literally coding for those fast cars
+## 📫 email me: 1517787858@qq.com 
+## 🤔My CSDN page:https://blog.csdn.net/acoistic
+## ⚡Always keeping faith.
 <!--
 **YueYoung888/YueYoung888** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
